@@ -21,6 +21,12 @@ Both parties agree on a large prime p and a generator g (a primitive root modulo
 | 3. Exchange public keys | Alice sends A = 8 to Bob | Bob sends B = 19 to Alice |
 | 4. Compute shared secret | s = B^a mod p = 19^6 mod 23 = 2 | s = A^b mod p = 8^15 mod 23 = 2 |
 
+Run the existing Python toy example to see both sides calculate the same secret using these fixed numbers.
+
+Run it now, within your browser:
+
+[![Run now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/thuva4/Algorithms?entrypoint=algorithms/cryptography/diffie-hellman/python/DiffieHellman.py)
+
 **Detailed computation of Alice's shared secret:**
 
 | Step | Computation | Result |
